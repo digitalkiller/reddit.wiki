@@ -5,7 +5,7 @@ reddit is unique in the social news scene in that we have a huge community of de
 
 * **API**
   * API overview and rules
-  * [API documentation](http://www.reddit.com/dev/api) ([Archive from 2017](https://web.archive.org/web/20170101141444/https://www.reddit.com/dev/api))
+  * [API documentation](http://www.reddit.com/dev/api) ([Archive from 2017](https://web.archive.org/web/20170101141444/https://www.reddit.com/dev/api) - DK)
   * API wrapper libraries
   * oEmbed API
 * **Code**
