@@ -22,7 +22,7 @@ When you've finished working on your patch, send us a pull request and we'll loo
 
 **[Please follow reddit's styleguides in your submissions.](https://web.archive.org/web/20161006150305/https://github.com/reddit/styleguide)** (Only README and the contents of the repository have survived. The rest has probably disappeared without a trace. - DK)
 
-When you've submitted a pull request, we may respond with bizarre emoticons. Read up on The Code Salon for info on our code review process.
+When you've submitted a pull request, we may respond with bizarre emoticons. Read up on [The Code Salon](https://github.com/digitalkiller/reddit/wiki/The-Code-Salon) for info on our code review process.
 
 ## Discuss reddit
 * Subscribe to [/r/redditdev](http://www.reddit.com/r/redditdev).
