@@ -1,12 +1,12 @@
-# Resources
-* reddit's built-in live API documentation
-* The Apigee API console Protip: Don't forget to specify a unique UserAgent in the Headers tab.
+## Resources
+* reddit's built-in [live API documentation](http://www.reddit.com/dev/api) ([Archive from 2017](https://web.archive.org/web/20170101141444/https://www.reddit.com/dev/api) - DK)
+* The [Apigee API console](https://apigee.com/console/reddit) (Dead. It refuses to work in [the archive](https://web.archive.org/web/20120603160210/https://apigee.com/console/reddit). - DK) Protip: Don't forget to specify a unique UserAgent in the Headers tab.
 * reddit requires OAuth for authentication.
 * Don't forget the list of API Wrappers
 
-# Rules
+## Rules
 We're happy to have API clients, crawlers, scrapers, and browser extensions, but they have to obey some rules:
-* Please ensure that all API clients follow Reddit's API terms
+* Please ensure that all API clients follow Reddit's [API terms](http://www.reddit.com/wiki/api)
 * Clients must authenticate with OAuth2
 * Clients connecting via OAuth2 may make up to 60 requests per minute. Monitor the following response headers to ensure that you're not exceeding the limits:
   * `X-Ratelimit-Used`: Approximate number of requests used in this period
@@ -19,12 +19,12 @@ We're happy to have API clients, crawlers, scrapers, and browser extensions, but
   * Many default User-Agents (like "Python/urllib" or "Java") are drastically limited to encourage unique and descriptive user-agent strings.
   * Including the version number and updating it as you build your application allows us to safely block old buggy/broken versions of your app.
   * **NEVER lie about your user-agent.** This includes spoofing popular browsers and spoofing other bots. We will ban liars with extreme prejudice.
-* Requests for multiple resources at a time are always better than requests for single-resources in a loop. Talk to us on /r/redditdev if we don't have a batch API for what you're trying to do.
+* Requests for multiple resources at a time are always better than requests for single-resources in a loop. Talk to us on [/r/redditdev](http://www.reddit.com/r/redditdev) if we don't have a batch API for what you're trying to do.
 * Our robots.txt is for search engines, not API clients. Obey these rules for API clients instead.
 
-# Glossary
-## Thing
+## Glossary
+### Thing
 See JSON for an overview of some of the response types.
 
-# Changes to the API
-Changes to the API can happen without warning if necessary, subscribe to /r/redditdev for announcements of changes.
+## Changes to the API
+Changes to the API can happen without warning if necessary, subscribe to [/r/redditdev](http://www.reddit.com/r/redditdev) for announcements of changes.
