@@ -5,7 +5,7 @@ reddit is unique in the social news scene in that we have a huge community of de
 
 * **API**
   * API overview and rules
-  * API documentation
+  * [API documentation](http://www.reddit.com/dev/api)
   * API wrapper libraries
   * oEmbed API
 * **Code**
@@ -21,13 +21,13 @@ Alternatively, you can see our Install Guide for instructions on setting up redd
 
 When you've finished working on your patch, send us a pull request and we'll look at merging up your changes. For simpler changes (template tweaks, CSS fixes, etc.) you're welcome to send unsolicited pull requests. For larger, more core, changes make sure to check with us first so you don't waste any time if we don't feel it's the right direction to go down.
 
-**Please follow reddit's styleguides in your submissions.**
+**[Please follow reddit's styleguides in your submissions.](https://web.archive.org/web/20161006150305/https://github.com/reddit/styleguide)** (Only README and the contents of the repository have survived. The rest has probably disappeared without a trace. - DK)
 
 When you've submitted a pull request, we may respond with bizarre emoticons. Read up on The Code Salon for info on our code review process.
 # Discuss reddit
 
-* Subscribe to /r/redditdev.
-* Join the IRC chat on freenode in #reddit-dev.
-* Subscribe to the Google Group.
+* Subscribe to [/r/redditdev](http://www.reddit.com/r/redditdev).
+* Join the IRC chat on [freenode](http://www.freenode.net/) in [#reddit-dev](irc://irc.freenode.net/reddit-dev).
+* Subscribe to the [Google Group](http://groups.google.com/group/reddit-dev). (Deleted. - DK)
 
-Note: these channels are for discussing development of reddit's code, if you are looking for a place to discuss open source in general, see #reddit on freenode.
+Note: these channels are for discussing development of reddit's code, if you are looking for a place to discuss open source in general, see [#reddit on freenode](irc://irc.freenode.net/reddit).
